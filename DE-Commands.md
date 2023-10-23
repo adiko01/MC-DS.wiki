@@ -9,7 +9,7 @@ Die Befehle des Plugins sind in 3 Bereiche eingeteilt
 ## account
 | Befehl                         | Permission              | Bemerkung | Ab Version |
 |--------------------------------|-------------------------|-----------|------------|
-| `/account changepw`            | `mcds.account.changepw` |           | 1.0.0      |
+| `/account changepw [password]` | `mcds.account.changepw` |           | 1.0.0      |
 | `/account help`                | `mcds.account.help`     |           | 1.0.0      |
 | `/account register [password]` | `mcds.account.register` |           | 1.0.0      |
 
