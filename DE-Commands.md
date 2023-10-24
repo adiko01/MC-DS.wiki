@@ -19,7 +19,8 @@ Die Befehle des Plugins sind in 3 Bereiche eingeteilt
 | `/ds help` | `mcds.ds.help` |           | 1.0.0      |
 
 ## mcds
-| Befehl        | Permission   | Bemerkung | Ab Version |
-|---------------|--------------|-----------|------------|
-| `/mcds about` | `mcds.about` |           | 1.0.0      |
-| `/mcds help`  | `mcds.help`  |           | 1.0.0      |
+| Befehl                 | Permission   | Bemerkung | Ab Version |
+|------------------------|--------------|-----------|------------|
+| `/mcds about`          | `mcds.about` |           | 1.0.0      |
+| `/mcds help`           | `mcds.help`  |           | 1.0.0      |
+| `/mcds link [service]` | `mcds.link`  |           | 1.0.0      |
